@@ -1,0 +1,598 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\interfaces\\igoalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\interfaces\\igoalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\dtos\\membergoaldtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\dtos\\membergoaldtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\entities\\savingsgoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\entities\\savingsgoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\interfaces\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\interfaces\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\middleware\\simpleauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\middleware\\simpleauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\utilities\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\utilities\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\utilities\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\utilities\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\implementations\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\implementations\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\implementations\\goalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\implementations\\goalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\implementations\\contributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\implementations\\contributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\interfaces\\icontributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\interfaces\\icontributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\controllers\\contributionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\controllers\\contributionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\controllers\\goalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\controllers\\goalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\dtos\\goaldtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\dtos\\goaldtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\dtos\\contributiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\dtos\\contributiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\entities\\membergoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\entities\\membergoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\entities\\contribution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\entities\\contribution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\models\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\models\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|d:\\hello\\auca\\final\\community\\communityfinanceapi\\communityfinanceapi\\communityfinanceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D1149D3-C869-4780-837D-E240CD0163BC}|CommunityFinanceAPI\\CommunityFinanceAPI.csproj|solutionrelative:communityfinanceapi\\communityfinanceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MemberGoalDTOs.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\MemberGoalDTOs.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\DTOs\\MemberGoalDTOs.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\MemberGoalDTOs.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\DTOs\\MemberGoalDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:53:56.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SavingsGoal.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\SavingsGoal.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\Entities\\SavingsGoal.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\SavingsGoal.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\Entities\\SavingsGoal.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:45:35.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IMemberService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IMemberService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Interfaces\\IMemberService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IMemberService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Interfaces\\IMemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:11:53.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IGoalService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IGoalService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Interfaces\\IGoalService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IGoalService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Interfaces\\IGoalService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:10:40.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAgwPgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:20:58.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAADwv2IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:25:13.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthDTOs.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\AuthDTOs.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\DTOs\\AuthDTOs.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\AuthDTOs.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\DTOs\\AuthDTOs.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwCoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:47:30.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Program.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Program.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Program.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAuwK0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T08:30:16.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IReportService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Interfaces\\IReportService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IReportService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Interfaces\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:02:50.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:06:50.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAswKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:12:21.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SimpleAuthMiddleware.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Middleware\\SimpleAuthMiddleware.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Middleware\\SimpleAuthMiddleware.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Middleware\\SimpleAuthMiddleware.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Middleware\\SimpleAuthMiddleware.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAuwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:14:07.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Controllers\\MembersController.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAuwAcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:55:01.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:54:37.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\appsettings.json",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\appsettings.json",
+              "RelativeToolTip": "CommunityFinanceAPI\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T08:33:19.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\Entities\\User.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\Entities\\User.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwB4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:44:52.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Utilities\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Utilities\\JwtHelper.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Utilities\\JwtHelper.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Utilities\\JwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:13:41.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Utilities\\EmailService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Utilities\\EmailService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Utilities\\EmailService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Utilities\\EmailService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:14:16.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserDTOs.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\UserDTOs.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\DTOs\\UserDTOs.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\UserDTOs.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\DTOs\\UserDTOs.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:48:10.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\ReportService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Implementations\\ReportService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\ReportService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Implementations\\ReportService.cs",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAAACsBAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:06:19.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GoalService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\GoalService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Implementations\\GoalService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\GoalService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Implementations\\GoalService.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAUwL0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:13:38.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ContributionService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\ContributionService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Implementations\\ContributionService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\ContributionService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Implementations\\ContributionService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:14:09.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IContributionService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IContributionService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Interfaces\\IContributionService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IContributionService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Interfaces\\IContributionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:11:21.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ContributionsController.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\ContributionsController.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Controllers\\ContributionsController.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\ContributionsController.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Controllers\\ContributionsController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAuwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:56:11.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GoalsController.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\GoalsController.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Controllers\\GoalsController.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\GoalsController.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Controllers\\GoalsController.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAuwOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:55:49.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAAAuwEMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:55:26.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAuwLkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:53:18.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Implementations\\UserService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:04:35.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:01:31.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReportDTOs.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\ReportDTOs.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\DTOs\\ReportDTOs.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\ReportDTOs.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\DTOs\\ReportDTOs.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:51:02.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GoalDTOs.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\GoalDTOs.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\DTOs\\GoalDTOs.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\GoalDTOs.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\DTOs\\GoalDTOs.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:48:51.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ContributionDTOs.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\ContributionDTOs.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\DTOs\\ContributionDTOs.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\DTOs\\ContributionDTOs.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\DTOs\\ContributionDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:49:22.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MemberGoal.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\MemberGoal.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\Entities\\MemberGoal.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\MemberGoal.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\Entities\\MemberGoal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:46:51.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Contribution.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\Contribution.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\Entities\\Contribution.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\Contribution.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\Entities\\Contribution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:46:09.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\Models\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\Models\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "CommunityFinanceAPI\\Models\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:43:55.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CommunityFinanceAPI.csproj",
+              "DocumentMoniker": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\CommunityFinanceAPI.csproj",
+              "RelativeDocumentMoniker": "CommunityFinanceAPI\\CommunityFinanceAPI.csproj",
+              "ToolTip": "D:\\hello\\auca\\final\\community\\CommunityFinanceAPI\\CommunityFinanceAPI\\CommunityFinanceAPI.csproj",
+              "RelativeToolTip": "CommunityFinanceAPI\\CommunityFinanceAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-10T06:56:55.237Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
